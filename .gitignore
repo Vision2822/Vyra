@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.dll
+*.py
+
+# Logs and dumps
+*.txt
+*.log
+
+# Config / scratch
+*.ini
+*.cppa
+
+# Excluded folders
+waste/
